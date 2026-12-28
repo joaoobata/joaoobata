@@ -4,9 +4,16 @@
 
 Atuo na garantia de qualidade, confiabilidade e estabilidade de aplicações **Web, Mobile e APIs REST** com regras de negócio críticas, unindo visão de produto e base técnica em desenvolvimento Full Stack. Graduado em **Análise e Desenvolvimento de Sistemas (FATEC Santana de Parnaíba)** e técnico em **Informática para Internet (ETEC)**, disponível para oportunidades **100% remotas (PJ / CLT)**.
 
+[![PayFlow Full QA CI](https://github.com/joaoobata/qa-payflow-demo/actions/workflows/payflow-qa-ci.yml/badge.svg)](https://github.com/joaoobata/qa-payflow-demo/actions/workflows/payflow-qa-ci.yml)
 [![API QA CI](https://github.com/joaoobata/api-testing-rest-postman-playwright/actions/workflows/api-tests.yml/badge.svg)](https://github.com/joaoobata/api-testing-rest-postman-playwright/actions/workflows/api-tests.yml)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-João%20Obata-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joao-obata/)
 [![Email](https://img.shields.io/badge/Email-joaovictorobata2005%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joaovictorobata2005@gmail.com)
+
+---
+
+## Projeto Real em Destaque (Aplicação + Pirâmide Completa de Testes)
+
+> **[`qa-payflow-demo`](https://github.com/joaoobata/qa-payflow-demo)** — Aplicação real Full-Stack (**Checkout & Webhooks Pix Idempotentes** em Node.js/Express + UI Web acessível) acompanhada de **14 testes automatizados reais** cobrindo **API REST + Contratos JSON Schema (AJV) + Segurança OWASP (Auth Bypass / Price Tampering) + E2E no Chromium + Acessibilidade WCAG 2.1 (`@axe-core/playwright`)**, rodando automaticamente no GitHub Actions. Basta rodar `npm install && npm test` (ou `npm start` para demonstração ao vivo).
 
 ---
 
